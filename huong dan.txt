@@ -1,0 +1,13 @@
+Sử dụng API có xác thực:
+B1: Tạo CSDL example05 kiểu utf8mb4_unicode_ci
+B2: chạy file jar bằng câu lệnh sau: java -jar APIFinalV2.jar --server.port=8080 (8080 là cổng api bạn có thể đổi cổng khác nếu trùng)
+B3: giải nén trang quản trị adminecommerce.rar
+B4: Cài thư viện cho react admin, vào thư mục giải nén và chạy câu lệnh: npm install
+B5: chạy bằng câu lệnh: npm run dev
+B6: vào dường dẫn tài liệu: http://localhost:8080/swagger-ui/index.html
+//EcommerceApp
+npx expo start
+//
+vnpay-server 
+chạy npm install
+node server.js
